@@ -2,9 +2,9 @@
 
 ## 💻 Junior CS Student @ FAU | Embedded Systems & CAD
 
-I'm currently a Junior at Florida Atlantic University (FAU) studying Computer Science.
+I'm currently a Junior at Florida Atlantic University studying Computer Science.
 
-I'm totally hooked on the intersection of hardware and software! I spend most of my time diving into:
+I spend most of my time diving into:
 
 **Embedded Software Development:** Writing efficient, low-level code for microcontrollers and specialized hardware.
 
