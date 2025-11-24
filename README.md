@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi, I'm Alex 👋👨‍💻 
+Computer Science Student | Embedded Software Enthusiast
+I'm a Junior Computer Science student at Florida Atlantic University
+My current technical interests lie at the intersection of hardware and software, focusing primarily on:💻 Embedded Software Development. Computer-Aided Design (CAD)🔧 
 
-<!--
-**l413x/l413x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbies & Side Projects
+I love applying technical problem-solving to real-world mechanical and physical challenges. This is reflected in my passions outside of class
+🚗 Automotive/Mechanics: Working on cars, diagnosing issues, and hands-on mechanical repair. This often inspires the projects i work on
 
-Here are some ideas to get you started:
+💡 What I'm Looking For
+I'm currently focused on opportunities to blend my software knowledge with my mechanical aptitude, especially in areas like real-time systems, IoT, and hardware prototyping.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Connect with Me! [LinkedIn Profile Link][Email: your.email@example.com]
