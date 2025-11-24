@@ -1,4 +1,4 @@
-Hi, I'm Alex 👋
+# Hi, I'm Alex 👋
 
 ## 💻 Junior CS Student @ FAU | Embedded Systems & CAD
 
